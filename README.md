@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there 👋 I'm Sakib Khan Rony
 
-<!--
-**sakib14877/sakib14877** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
 
-Here are some ideas to get you started:
+🔒 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 💻 Learning C Programming
+- 🌐 Studying Computer Networks
+- 🐧 Linux Enthusiast
+- 🔐 Interested in Cybersecurity
+- 📚 Always learning new technologies
+
+---
+
+## 🛠️ Technologies I'm Learning
+
+- C
+- Git & GitHub
+- Cisco Packet Tracer
+- Linux
+- Computer Networks
+- OpenGL
+- Python (Beginner)
+
+---
+
+## 🎯 2026 Goals
+
+- Complete Networking Fundamentals
+- Master Linux
+- Learn Python
+- Start CTF Challenges
+- Build Cybersecurity Projects
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/sakib14877
